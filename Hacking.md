@@ -1,0 +1,1 @@
+Some basic code, which can be compiled by node gyp and linked against root, it's just a hacky PoC/demo: <https://gist.github.com/jnugh/552d057c7f6164c94c2f>
